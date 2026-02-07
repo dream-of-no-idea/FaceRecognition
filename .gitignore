@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv310/
+
+# IDEs
+.idea/
+.vscode/
+
+# Data / binaries
+*.db
+*.whl
+
+# Logs
+*.log
